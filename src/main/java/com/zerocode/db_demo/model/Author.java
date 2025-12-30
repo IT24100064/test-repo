@@ -18,6 +18,7 @@ public class Author {
     private String name;
     private Gender gender;
     private LocalDate dateOfBirth;
+    private String country;
 
     @ManyToMany(mappedBy = "authors")
     private List<Book> books;
