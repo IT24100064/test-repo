@@ -14,6 +14,9 @@ public class Category {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long categoryId;
     private String name;
+    private String description;
+    private String image;
+    private String status;
 
     @OneToMany(mappedBy = "category")
     private List<Book> books;

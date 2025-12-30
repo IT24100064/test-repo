@@ -20,6 +20,9 @@ public class Book {
     private Double price;
     private LocalDate createdDate;
     private Status status;
+    private String image;
+    private String description;
+
 
 
     @ManyToOne
